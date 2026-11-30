@@ -1,0 +1,51 @@
+
+/* SHINOBI — GLOBAL MOTION SYSTEM */
+
+.section-reveal {
+  width: 100%;
+}
+
+/* Transitions des liens */
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 1px solid var(--crimson);
+  outline-offset: 5px;
+}
+
+/* Interaction des cartes */
+
+.project-card,
+.expertise-card,
+.service-card {
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease,
+    background-color 0.4s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .project-card:hover,
+  .expertise-card:hover,
+  .service-card:hover {
+    transform: translateY(-5px);
+  }
+}
+
+/* Réduction des animations */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
