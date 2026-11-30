@@ -1,39 +1,7 @@
 
 import { ArrowUpRight } from 'lucide-react'
+import { experiences } from '../../data/experiences'
 import '../../styles/experience.css'
-
-const experiences = [
-  {
-    period: 'FÉV. — MARS 2025',
-    number: '01',
-    title: 'Script Management',
-    category: 'APPLICATION DE GESTION',
-    description:
-      "Participation au développement d'un outil de gestion de scripts. Mon travail était principalement orienté vers la réalisation des interfaces frontend et l'intégration des fonctionnalités confiées.",
-    contribution: 'Développement frontend',
-    technologies: ['JavaScript', 'Frontend'],
-  },
-  {
-    period: 'MARS — JUIN 2025',
-    number: '02',
-    title: 'Communication Tool',
-    category: 'OUTIL DE COMMUNICATION',
-    description:
-      "Contribution au développement d'un outil de communication, avec notamment la mise en place d'une API d'envoi de messages et d'une API de gestion des contacts.",
-    contribution: 'Développement de fonctionnalités backend',
-    technologies: ['Go', 'Gin', 'WebSocket'],
-  },
-  {
-    period: 'AVRIL 2025',
-    number: '03',
-    title: 'Audio Player',
-    category: 'APPLICATION AUDIO',
-    description:
-      "Prise en charge de toute la partie lecture audio de l'application : une expérience qui m'a permis de travailler avec Dart et Spring Boot.",
-    contribution: 'Développement du module audio',
-    technologies: ['Dart', 'Spring Boot'],
-  },
-]
 
 export default function Experience() {
   return (
@@ -42,41 +10,53 @@ export default function Experience() {
         <span className="section-index">05 — EXPERIENCE</span>
         <span className="experience-heading-line" />
         <span className="experience-heading-label">
-          LEARNING THROUGH BUILDING
+          THE PROFESSIONAL JOURNEY
         </span>
       </div>
 
       <div className="experience-intro">
         <h2>
-          From learning
+          Learning through
           <br />
-          to <span>building.</span>
+          <span>experience.</span>
         </h2>
 
-        <div className="experience-summary">
-          <span className="experience-company">VIPP</span>
-          <h3>Full-Stack Developer</h3>
-          <p>2025 — Present</p>
-          <span className="experience-location">
-            Professional experience
-          </span>
+        <p>
+          Chaque expérience professionnelle est une occasion
+          d'apprendre, de contribuer à un projet réel et de développer
+          de nouvelles compétences.
+        </p>
+      </div>
+
+      <div className="experience-company">
+        <div className="experience-company-mark">V.</div>
+        <div>
+          <h3>Vipp</h3>
+          <span>Professional experience · 2025 — Present</span>
         </div>
       </div>
 
       <div className="experience-timeline">
         {experiences.map((experience) => (
-          <article className="experience-item" key={experience.number}>
+          <article
+            className="experience-item"
+            key={experience.id}
+          >
             <div className="experience-marker">
               <span>{experience.number}</span>
             </div>
 
-            <div className="experience-content">
+            <div className="experience-card">
               <div className="experience-meta">
-                <span>{experience.period}</span>
                 <span>{experience.category}</span>
+                <span>{experience.period}</span>
               </div>
 
               <h3>{experience.title}</h3>
+
+              <p className="experience-role">
+                {experience.role}
+              </p>
 
               <p className="experience-description">
                 {experience.description}
@@ -87,24 +67,33 @@ export default function Experience() {
                 <p>{experience.contribution}</p>
               </div>
 
-              <div className="experience-technologies">
-                {experience.technologies.map((technology) => (
-                  <span key={technology}>{technology}</span>
-                ))}
+              {experience.technologies.length > 0 && (
+                <div className="experience-stack">
+                  {experience.technologies.map((technology) => (
+                    <span key={technology}>{technology}</span>
+                  ))}
+                </div>
+              )}
+
+              <div className="experience-learning">
+                <span>WHAT I LEARNED</span>
+                <p>{experience.learning}</p>
               </div>
             </div>
           </article>
         ))}
       </div>
 
-      <div className="experience-footer">
+      <div className="experience-outro">
+        <span>THE JOURNEY CONTINUES</span>
         <p>
-          Chaque expérience m'a permis de découvrir de nouvelles
-          technologies, de prendre des responsabilités et de progresser
-          dans ma manière de concevoir des applications.
+          De nouvelles technologies, de nouveaux défis et
+          toujours la même volonté de progresser.
         </p>
-
-        <span>PROGRESS IS BUILT, NOT DECLARED.</span>
+        <a href="#education">
+          Découvrir mon parcours académique
+          <ArrowUpRight size={18} />
+        </a>
       </div>
     </section>
   )

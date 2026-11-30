@@ -331,3 +331,37 @@
     transform: none;
   }
 }
+
+
+.project-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.project-external-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: rgba(234, 232, 223, 0.55);
+  font-size: 11px;
+  transition: color 0.3s ease;
+}
+
+.project-external-link:hover {
+  color: var(--ivory, #eae8df);
+}
+
+@media (max-width: 480px) {
+  .project-actions {
+    gap: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-external-link {
+    transition: none;
+  }
+}

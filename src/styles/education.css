@@ -1,224 +1,237 @@
 
-.education {
-  background: var(--ivory);
-  color: var(--obsidian);
-  padding: 130px 7%;
+.education-section {
+  position: relative;
+  padding: 140px 7%;
+  background: var(--color-ivory, #eae8df);
+  color: var(--color-obsidian, #111211);
+  overflow: hidden;
 }
 
 .education-container {
+  width: 100%;
   max-width: 1400px;
   margin: 0 auto;
 }
 
 .education-heading {
+  margin-bottom: 100px;
+}
+
+.education-heading .section-index {
+  display: inline-block;
+  margin-bottom: 45px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  color: var(--color-sage, #738575);
+}
+
+.education-title-row {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  gap: 60px;
-  margin-bottom: 90px;
+  gap: 40px;
 }
 
-.education-heading h2 {
-  margin: 22px 0 0;
-  font-size: clamp(3.5rem, 7vw, 6.5rem);
-  line-height: 0.92;
-  letter-spacing: -5px;
-  font-weight: 800;
+.education-title-row h2 {
+  margin: 0;
+  font-family: var(--font-heading, sans-serif);
+  font-size: clamp(4rem, 9vw, 8.5rem);
+  font-weight: 500;
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+  text-transform: uppercase;
 }
 
-.education-heading h2 span {
-  color: var(--crimson);
-}
-
-.education-heading h2 em {
-  font-family: Georgia, serif;
-  font-weight: 400;
-}
-
-.education-kicker,
-.section-index {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 10px;
-  letter-spacing: 2px;
-}
-
-.education-kicker {
-  color: var(--crimson);
-  margin-top: 30px;
+.education-title-row h2 span {
+  color: var(--color-sage, #738575);
 }
 
 .education-intro {
-  max-width: 380px;
-  color: #66665f;
-  font-size: 14px;
-  line-height: 1.9;
-  margin-bottom: 8px;
+  max-width: 300px;
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #686961;
 }
 
-.education-content {
-  display: grid;
-  grid-template-columns: 1.5fr 0.8fr;
-  gap: 90px;
-}
-
-.education-column-title {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding-bottom: 22px;
-  border-bottom: 1px solid #11121125;
-}
-
-.education-column-title svg {
-  color: var(--crimson);
-}
-
-.education-column-title h3 {
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.education-timeline {
-  margin-top: 15px;
+.education-list {
+  border-top: 1px solid rgba(17, 18, 17, 0.2);
 }
 
 .education-item {
   display: grid;
-  grid-template-columns: 50px 1fr;
-  gap: 20px;
-  padding: 35px 0;
-  border-bottom: 1px solid #11121120;
+  grid-template-columns: 70px 1fr 40px;
+  gap: 35px;
+  padding: 45px 0;
+  border-bottom: 1px solid rgba(17, 18, 17, 0.2);
+  transition: padding 0.3s ease;
+}
+
+.education-item:hover {
+  padding-left: 12px;
+  padding-right: 12px;
 }
 
 .education-number {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
-  color: var(--crimson);
-  padding-top: 5px;
+  padding-top: 4px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.75rem;
+  color: var(--color-sage, #738575);
+}
+
+.education-content {
+  min-width: 0;
 }
 
 .education-meta {
   display: flex;
   justify-content: space-between;
   gap: 20px;
-  margin-bottom: 15px;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 9px;
-  letter-spacing: 1px;
-  color: #77776f;
+  margin-bottom: 22px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  color: #77786f;
 }
 
-.education-item h4,
-.additional-item h4 {
-  font-size: 23px;
-  margin: 0 0 8px;
-  letter-spacing: -0.7px;
-}
-
-.education-item h5,
-.additional-item h5 {
-  color: var(--crimson);
-  font-size: 12px;
-  font-weight: 600;
-  margin: 0 0 13px;
-}
-
-.education-item p,
-.additional-item p {
-  max-width: 550px;
-  color: #66665f;
-  font-size: 12px;
-  line-height: 1.8;
+.education-content h3 {
   margin: 0;
+  font-family: var(--font-heading, sans-serif);
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
 }
 
-.additional-item {
-  padding: 35px 0;
-  border-bottom: 1px solid #11121120;
+.education-content h4 {
+  margin: 12px 0 18px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-crimson, #b52e32);
 }
 
-.additional-period {
-  display: block;
-  font-family: 'IBM Plex Mono', monospace;
-  color: #77776f;
-  font-size: 10px;
-  margin-bottom: 15px;
+.education-description {
+  max-width: 650px;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: #686961;
 }
 
-.education-note {
-  position: relative;
-  margin-top: 45px;
-  padding: 28px;
-  background: var(--obsidian);
-  color: var(--ivory);
-  overflow: hidden;
-}
-
-.education-note > span {
-  display: block;
-  color: var(--crimson);
-  font-size: 38px;
-  margin-bottom: 20px;
-}
-
-.education-note p {
-  font-size: 12px;
-  line-height: 1.9;
-  color: #c2c1b9;
-}
-
-.education-note small {
-  display: block;
+.education-focus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-top: 25px;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 9px;
-  letter-spacing: 2px;
-  color: #92928b;
 }
+
+.education-focus span {
+  padding: 8px 12px;
+  border: 1px solid rgba(17, 18, 17, 0.18);
+  border-radius: 2px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.65rem;
+  color: #55564f;
+}
+
+.education-icon {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  color: var(--color-sage, #738575);
+}
+
+.education-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 35px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.68rem;
+  letter-spacing: 0.15em;
+  color: var(--color-sage, #738575);
+}
+
+/* Responsive */
 
 @media (max-width: 900px) {
-  .education-content {
-    grid-template-columns: 1fr;
-    gap: 60px;
+  .education-section {
+    padding: 110px 6%;
   }
 
   .education-heading {
-    flex-direction: column;
+    margin-bottom: 70px;
+  }
+
+  .education-title-row {
     align-items: flex-start;
-    gap: 25px;
+    flex-direction: column;
+    gap: 30px;
   }
 
   .education-intro {
-    max-width: 550px;
+    max-width: 420px;
   }
 }
 
 @media (max-width: 600px) {
-  .education {
-    padding: 90px 6%;
+  .education-section {
+    padding: 85px 6%;
   }
 
   .education-heading {
     margin-bottom: 55px;
   }
 
-  .education-heading h2 {
-    font-size: 3.5rem;
-    letter-spacing: -3px;
+  .education-heading .section-index {
+    margin-bottom: 30px;
+  }
+
+  .education-title-row h2 {
+    font-size: clamp(3.5rem, 17vw, 5.5rem);
   }
 
   .education-item {
-    grid-template-columns: 30px 1fr;
-    gap: 12px;
+    grid-template-columns: 32px 1fr;
+    gap: 15px;
+    padding: 32px 0;
+  }
+
+  .education-item:hover {
+    padding-left: 0;
+    padding-right: 0;
   }
 
   .education-meta {
     flex-direction: column;
-    gap: 7px;
+    gap: 8px;
+    font-size: 0.6rem;
   }
 
-  .education-item h4,
-  .additional-item h4 {
-    font-size: 20px;
+  .education-content h3 {
+    font-size: 1.8rem;
+  }
+
+  .education-description {
+    font-size: 0.85rem;
+  }
+
+  .education-icon {
+    display: none;
+  }
+
+  .education-focus {
+    gap: 6px;
+  }
+
+  .education-focus span {
+    font-size: 0.6rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .education-item {
+    transition: none;
   }
 }

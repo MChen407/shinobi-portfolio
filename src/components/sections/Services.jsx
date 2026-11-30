@@ -1,88 +1,115 @@
 
-import { ArrowUpRight } from 'lucide-react'
-import '../../styles/services.css'
+import { motion, useReducedMotion } from 'framer-motion'
+import { ArrowUpRight, Code2, Database, FileText } from 'lucide-react'
+import { services } from '../../data/services'
 
-const services = [
-  {
-    number: '01',
-    title: 'Web Development',
-    description:
-      "Création de sites web modernes, responsives et adaptés aux besoins des entreprises, associations et porteurs de projets.",
-    details: ['Sites vitrines', 'Applications web', 'Interfaces responsives'],
-  },
-  {
-    number: '02',
-    title: 'Backend & API',
-    description:
-      "Développement de fonctionnalités backend, conception d'API et intégration de bases de données pour donner vie aux applications.",
-    details: ['API REST', 'Logique métier', 'Gestion des données'],
-  },
-  {
-    number: '03',
-    title: 'SEO & Web Writing',
-    description:
-      "Création et optimisation de contenus web structurés, pensés pour les lecteurs et les fondamentaux du référencement naturel.",
-    details: ['Rédaction web SEO', 'Optimisation On-page', 'Structuration de contenu'],
-  },
-]
+const serviceIcons = {
+  'web-development': Code2,
+  'backend-development': Database,
+  'seo-writing': FileText,
+}
 
-export default function Services() {
+function Services() {
+  const shouldReduceMotion = useReducedMotion()
+
   return (
-    <section id="services" className="services-section">
-      <div className="services-heading">
-        <span className="section-index">06 — SERVICES</span>
-        <span className="services-heading-line" />
-        <span className="services-heading-label">HOW I CAN CONTRIBUTE</span>
-      </div>
+    <section className="services-section" id="services">
+      <div className="services-container">
 
-      <div className="services-intro">
-        <h2>
-          Turning ideas
-          <br />
-          into <span>solutions.</span>
-        </h2>
+        <motion.div
+          className="services-heading"
+          initial={shouldReduceMotion ? false : { opacity: 0, y: 25 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7 }}
+        >
+          <span className="section-index">06 / WHAT I DO</span>
 
-        <p>
-          J'accompagne les entreprises et porteurs de projets dans la
-          réalisation de leurs besoins numériques, avec une approche
-          fondée sur l'écoute, la réflexion et la progression continue.
-        </p>
-      </div>
+          <div className="services-title-row">
+            <h2>
+              Turning ideas
+              <br />
+              <span>into reality.</span>
+            </h2>
 
-      <div className="services-list">
-        {services.map((service) => (
-          <article className="service-item" key={service.number}>
-            <span className="service-number">{service.number}</span>
+            <p>
+              I build, develop and write.
+              Exploring ideas and turning them
+              into useful digital experiences.
+            </p>
+          </div>
+        </motion.div>
 
-            <div className="service-main">
-              <h3>{service.title}</h3>
-              <p>{service.description}</p>
+        <div className="services-list">
+          {services.map((service, index) => {
+            const Icon = serviceIcons[service.id]
 
-              <div className="service-details">
-                {service.details.map((detail) => (
-                  <span key={detail}>{detail}</span>
-                ))}
-              </div>
-            </div>
+            return (
+              <motion.article
+                className="service-card"
+                key={service.id}
+                initial={
+                  shouldReduceMotion
+                    ? false
+                    : { opacity: 0, y: 30 }
+                }
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{
+                  duration: 0.6,
+                  delay: shouldReduceMotion ? 0 : index * 0.1,
+                }}
+              >
+                <div className="service-card-top">
+                  <span className="service-number">
+                    {service.number}
+                  </span>
 
-            <span className="service-arrow">
-              <ArrowUpRight size={22} />
-            </span>
-          </article>
-        ))}
-      </div>
+                  <Icon size={23} strokeWidth={1.4} />
+                </div>
 
-      <div className="services-cta">
-        <div>
-          <span className="services-cta-label">HAVE A PROJECT IN MIND?</span>
-          <h3>Let's build something meaningful.</h3>
+                <div className="service-card-content">
+                  <span className="service-subtitle">
+                    {service.subtitle}
+                  </span>
+
+                  <h3>{service.title}</h3>
+
+                  <p>{service.description}</p>
+
+                  <div className="service-deliverables">
+                    {service.deliverables.map((item) => (
+                      <span key={item}>{item}</span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="service-technologies">
+                  {service.technologies.map((tech) => (
+                    <span key={tech}>{tech}</span>
+                  ))}
+                </div>
+              </motion.article>
+            )
+          })}
         </div>
 
-        <a href="#contact" aria-label="Discutons de votre projet">
-          Discutons de votre projet
-          <ArrowUpRight size={18} />
-        </a>
+        <div className="services-bottom">
+          <p>
+            Have a project in mind?
+            <br />
+            <span>Let's build something useful.</span>
+          </p>
+
+          <a href="#contact" className="services-contact-link">
+            DISCUSS A PROJECT
+            <ArrowUpRight size={18} />
+          </a>
+        </div>
+
       </div>
     </section>
   )
 }
+
+export default Services
