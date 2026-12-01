@@ -58,7 +58,7 @@ useEffect(() => {
 >
       <header className="details-header">
         <Link to="/" className="details-brand">
-          <img src="/shinobi-logo.svg" alt="SHINOBI — Think. Build. Evolve." />
+          <img src="/shinobi-logo.png" alt="SHINOBI — Think. Build. Evolve." />
         </Link>
 
         <Link to="/#projects" className="details-back">

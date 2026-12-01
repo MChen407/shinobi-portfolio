@@ -118,7 +118,9 @@ export default function Hero() {
       <div className="hero-footer">
         <span>WHERE LOGIC MEETS CREATIVITY.</span>
 
-<div className="hero-seal" aria-label="Shinobi"><img src="/favicon.svg" alt="" /></div>
+        <div className="hero-seal" aria-label="Shinobi">
+          <img src="/favicon.png" alt="" />
+        </div>
 
         <a href="#about" aria-label="Découvrir la section À propos">
           SCROLL TO EXPLORE <ArrowUpRight size={15} />

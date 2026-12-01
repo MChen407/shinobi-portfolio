@@ -37,7 +37,7 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <a href="#top" className="brand" onClick={closeMenu}>
-        <img src="/shinobi-logo.svg" alt="SHINOBI — Think. Build. Evolve." />
+        <img src="/shinobi-logo.png" alt="SHINOBI — Think. Build. Evolve." />
       </a>
 
       <nav className="nav-links" aria-label="Navigation principale">
