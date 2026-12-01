@@ -27,6 +27,18 @@
   letter-spacing: 0.12em;
 }
 
+.details-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.details-brand img {
+  width: 190px;
+  height: 48px;
+  object-fit: contain;
+}
+
 .details-brand span,
 .details-footer > a:first-child span,
 .details-hero h1 span {
@@ -96,17 +108,19 @@
   margin-top: 70px;
   min-height: 280px;
   max-height: 600px;
-  aspect-ratio: 16 / 8;
+  aspect-ratio: 16 / 9;
   background: #1b1c1a;
   border: 1px solid rgba(234, 232, 223, 0.18);
   overflow: hidden;
 }
 
-.details-visual img {
+.details-visual img,
+.details-visual video {
   width: 100%;
   height: 100%;
   min-height: 280px;
-  object-fit: cover;
+  object-fit: contain;
+  background: #111211;
   display: block;
 }
 
@@ -329,6 +343,11 @@
     padding: 55px 6% 70px;
   }
 
+  .details-brand img {
+    width: 145px;
+    height: 38px;
+  }
+
   .details-subtitle {
     margin-top: 65px;
   }
@@ -341,7 +360,7 @@
 
   .details-visual {
     margin-top: 45px;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 9;
   }
 
   .details-overview,

@@ -94,7 +94,7 @@ export default function Hero() {
         >
           <div className="portrait-frame">
             <img
-              src="/images/portrait/shinobi-portrait.jpg"
+              src="/images/portrait/shinobi-portrait.png"
               alt="Portrait de Mourchid Alao Assani"
               onError={(event) => {
                 event.currentTarget.style.display = 'none'
@@ -118,9 +118,7 @@ export default function Hero() {
       <div className="hero-footer">
         <span>WHERE LOGIC MEETS CREATIVITY.</span>
 
-        <div className="hero-seal" aria-label="Shinobi">
-          忍
-        </div>
+<div className="hero-seal" aria-label="Shinobi"><img src="/favicon.svg" alt="" /></div>
 
         <a href="#about" aria-label="Découvrir la section À propos">
           SCROLL TO EXPLORE <ArrowUpRight size={15} />

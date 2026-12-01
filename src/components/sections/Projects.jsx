@@ -76,12 +76,12 @@ export default function Projects() {
                 </Link>
 
                 <a
-                  href={project.link}
+                  href={project.externalLink || project.link}
                   target="_blank"
                   rel="noreferrer"
                   className="project-external-link"
                 >
-                  Voir le projet
+                  {project.externalLabel || 'Voir le projet'}
                   <ArrowUpRight size={16} />
                 </a>
               </div>

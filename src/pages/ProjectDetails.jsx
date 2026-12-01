@@ -58,7 +58,7 @@ useEffect(() => {
 >
       <header className="details-header">
         <Link to="/" className="details-brand">
-          SHINOBI<span>.</span>
+          <img src="/shinobi-logo.svg" alt="SHINOBI — Think. Build. Evolve." />
         </Link>
 
         <Link to="/#projects" className="details-back">
@@ -87,14 +87,25 @@ useEffect(() => {
         </div>
 
         <div className="details-visual">
-          <img
-            src={project.image}
-            alt={`Aperçu de ${project.name}`}
-            onError={(event) => {
-              event.currentTarget.style.display = 'none'
-            }}
-          />
-          <span>VISUAL / {project.number}</span>
+          {project.videos?.length ? (
+            <video
+              src={project.videos[0].src}
+              poster={project.image}
+              aria-label={project.videos[0].title || `Video de ${project.name}`}
+              controls
+              playsInline
+              preload="metadata"
+            />
+          ) : (
+            <img
+              src={project.image}
+              alt={`Aperçu de ${project.name}`}
+              onError={(event) => {
+                event.currentTarget.style.display = 'none'
+              }}
+            />
+          )}
+          <span>{project.videos?.length ? 'VIDEO' : 'VISUAL'} / {project.number}</span>
         </div>
       </section>
 
@@ -112,6 +123,7 @@ useEffect(() => {
 
           <div>
             <p>{project.overview}</p>
+            {project.objective && <p>{project.objective}</p>}
 
             <div className="details-facts">
               <div>
@@ -197,8 +209,8 @@ useEffect(() => {
 
       <section className="details-visit">
         <span>WANT TO EXPLORE THE PROJECT?</span>
-        <a href={project.link} target="_blank" rel="noreferrer">
-          Visiter le projet
+        <a href={project.externalLink || project.link} target="_blank" rel="noreferrer">
+          {project.externalLabel || 'Visiter le projet'}
           <ArrowUpRight size={20} />
         </a>
       </section>

@@ -22,10 +22,15 @@
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
   flex-shrink: 0;
-  font-size: 22px;
-  font-weight: 800;
-  letter-spacing: 3px;
+}
+
+.brand img {
+  width: min(200px, 48vw);
+  height: 48px;
+  object-fit: contain;
 }
 
 .brand span {
@@ -111,6 +116,11 @@
 
   .brand {
     font-size: 20px;
+  }
+
+  .brand img {
+    width: min(175px, 52vw);
+    height: 42px;
   }
 
   .nav-links,

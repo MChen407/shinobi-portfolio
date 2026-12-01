@@ -31,34 +31,47 @@ export const projects = [
     gallery: [],
   },
   {
-    slug: 'aceemub-blog',
+    slug: 'jules-waiga',
     number: '02',
-    name: 'ACEEMUB BLOG',
-    category: 'WEB PLATFORM',
-    subtitle: 'Donner une présence numérique à une association.',
-    description:
-      "Une plateforme web dédiée à la présentation des activités d'une association musulmane, avec blog, commentaires, gestion des membres et cartes de membre.",
-    role: 'Chef de projet & Full-Stack',
-    type: 'Projet personnel',
-    status: 'Completed',
+    name: 'Jules Waiga',
+    category: 'ATHLETE PORTFOLIO',
+    subtitle: 'Mettre en valeur l’identité et le parcours d’un athlète.',
     year: '2026',
-    stack: ['React', 'Express.js', 'Prisma'],
-    image: '/images/projects/aceemub.jpg',
-    link: 'https://github.com/MChen407/Aceemub_blog',
+    status: 'In development',
+    description:
+      "Conception et développement d'un portfolio web dédié à la présentation de l'identité, du parcours et des performances d'un athlète.",
+    role: 'Développeur Full Stack',
+    type: 'Projet personnel',
+    stack: ['Vue.js'],
+    image: '/images/projects/gallery/julesportfolio/julesportfolio.png',
+    externalLink: 'https://julesportfolio-one.vercel.app/',
+    externalLabel: 'VISIT WEBSITE',
     overview:
-      "ACEEMUB Blog est une plateforme destinée à présenter les activités d'une association et à faciliter la diffusion de ses contenus.",
+      "Jules Waiga est un projet de portfolio sportif conçu pour offrir une présence numérique professionnelle à un athlète et mettre en valeur son profil.",
+    objective:
+      "Développer une plateforme web qui présente l'identité de l'athlète, son parcours et ses réalisations à travers une expérience utilisateur claire et soignée.",
     contribution:
-      "J'interviens comme chef de projet et développeur Full-Stack dans la réalisation de la plateforme.",
+      "J'interviens sur le développement Full Stack du projet. J'ai réalisé les différentes interfaces frontend avec Vue.js, à l'exception de la partie blog. Le développement backend reste à effectuer.",
     features: [
-      'Présentation des activités associatives',
-      'Publication d’articles',
-      'Commentaires',
-      'Gestion des membres',
-      'Cartes de membre',
+      'Développement des interfaces frontend',
+      'Intégration des différentes pages du portfolio',
+      'Conception de l’expérience utilisateur',
+      'Mise en page responsive',
     ],
     reflection:
-      "Ce projet me permet de travailler sur une application web complète, de la conception de l'interface à la mise en place des fonctionnalités côté serveur.",
-    gallery: [],
+      "Ce projet me permet de travailler sur une expérience web orientée vers la valorisation d'un profil sportif. Après la réalisation des interfaces frontend, la prochaine étape consiste à concevoir et développer le backend pour rendre la plateforme pleinement fonctionnelle.",
+    gallery: [
+      {
+        src: '/images/projects/gallery/julesportfolio/julesportfolio.png',
+        alt: 'Aperçu du portfolio de Jules Waiga',
+      },
+    ],
+    videos: [
+      {
+        src: '/images/projects/videos/jules.mp4',
+        title: 'Présentation du portfolio de Jules Waiga',
+      },
+    ],
   },
   {
     slug: 'swisswood',
@@ -101,7 +114,7 @@ export const projects = [
     status: 'Completed',
     year: '2025',
     stack: ['Vue.js'],
-    image: '/images/projects/satecs.jpg',
+    image: '/images/projects/gallery/satecs/satecs.png',
     link: 'https://satecssarl.vercel.app/',
     overview:
       "SATECS est un site vitrine conçu pour présenter les activités et les services d'une entreprise.",
@@ -115,6 +128,17 @@ export const projects = [
     ],
     reflection:
       "Ce projet m'a permis de travailler sur un site vitrine professionnel et sur la présentation claire de plusieurs activités commerciales.",
-    gallery: [],
+    gallery: [
+      {
+        src: '/images/projects/gallery/satecs/satecs.png',
+        alt: 'Aperçu du site SATECS',
+      },
+    ],
+    videos: [
+      {
+        src: '/images/projects/videos/SatecsPitch.mp4',
+        title: 'Présentation du site SATECS',
+      },
+    ],
   },
 ]

@@ -160,11 +160,9 @@ a {
 
 .portrait-frame {
   position: absolute;
-  inset: 0 20px 20px 0;
+  inset: 0;
   overflow: hidden;
-  background:
-    linear-gradient(145deg, #55564d, #242520 65%, #171815);
-  border: 1px solid #ffffff20;
+  background: transparent;
 }
 
 .portrait-frame img {
@@ -174,7 +172,7 @@ a {
   height: 100%;
   object-fit: cover;
   object-position: center 25%;
-  filter: grayscale(100%) contrast(1.08);
+  filter: contrast(1.04) saturate(1.04);
 }
 
 .portrait-placeholder {
@@ -224,10 +222,13 @@ a {
   place-items: center;
   width: 37px;
   height: 37px;
-  border: 1px solid var(--crimson);
-  color: var(--crimson);
-  font-size: 21px;
-  transform: rotate(-7deg);
+  border: 0;
+}
+
+.hero-seal img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .hero-footer a {
@@ -353,34 +354,17 @@ a {
     var(--obsidian);
 }
 
-/* Cadre photographique */
-
 .portrait-frame {
   isolation: isolate;
-  box-shadow: 22px 22px 0 rgba(181, 46, 50, 0.08);
+  box-shadow: none;
 }
 
 .portrait-frame::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  pointer-events: none;
-  background:
-    linear-gradient(
-      180deg,
-      transparent 55%,
-      rgba(17, 18, 17, 0.65) 100%
-    );
+  content: none;
 }
 
 .portrait-frame::after {
-  content: "";
-  position: absolute;
-  z-index: 4;
-  inset: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  pointer-events: none;
+  content: none;
 }
 
 .portrait-frame img {
@@ -391,7 +375,7 @@ a {
 
 .hero-portrait:hover .portrait-frame img {
   transform: scale(1.035);
-  filter: grayscale(65%) contrast(1.12);
+  filter: contrast(1.08) saturate(1.08);
 }
 
 /* Détails graphiques */
@@ -433,16 +417,11 @@ a {
 
 .hero-seal {
   position: relative;
-  transition:
-    transform 0.4s ease,
-    background 0.4s ease,
-    color 0.4s ease;
+  transition: transform 0.4s ease;
 }
 
 .hero-seal:hover {
-  transform: rotate(0deg) scale(1.08);
-  background: var(--crimson);
-  color: var(--ivory);
+  transform: scale(1.08);
 }
 
 /* Mouvement subtil du caractère japonais */
@@ -483,6 +462,6 @@ a {
   }
 
   .portrait-frame {
-    box-shadow: 12px 12px 0 rgba(181, 46, 50, 0.08);
+    box-shadow: none;
   }
 }
