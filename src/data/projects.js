@@ -44,7 +44,7 @@ export const projects = [
     type: 'Projet personnel',
     stack: ['Vue.js'],
     image: '/images/projects/gallery/julesportfolio/julesportfolio.png',
-    externalLink: 'https://julesportfolio-one.vercel.app/',
+    externalLink: 'https://jules-portfolio-swart.vercel.app/',
     externalLabel: 'VISIT WEBSITE',
     overview:
       "Jules Waiga est un projet de portfolio sportif conçu pour offrir une présence numérique professionnelle à un athlète et mettre en valeur son profil.",
